@@ -1,7 +1,9 @@
 {
   "events": {
     "3386b5bc92dcb015": {
-      "fred_baseline_obs_date": "2026-10-01"
+      "date": "2026-12-04",
+      "fred_baseline_obs_date": "2026-10-01",
+      "pre_announced": true
     },
     "45e98692b601b0e6": {
       "date": "2026-11-25",
@@ -19,7 +21,9 @@
       "t15_sent": true
     },
     "8bc72b52eff6c39a": {
-      "fred_baseline_obs_date": "2026-10-01"
+      "date": "2026-12-04",
+      "fred_baseline_obs_date": "2026-10-01",
+      "pre_announced": true
     },
     "a194143a5aa67456": {
       "date": "2026-11-19",
@@ -31,5 +35,5 @@
       "t15_sent": true
     }
   },
-  "last_daily_digest_date": "2026-12-03"
+  "last_daily_digest_date": "2026-12-04"
 }
