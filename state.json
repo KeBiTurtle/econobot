@@ -3,7 +3,10 @@
     "3386b5bc92dcb015": {
       "date": "2026-12-04",
       "fred_baseline_obs_date": "2026-10-01",
+      "interpretation_sent": false,
       "pre_announced": true,
+      "result_sent": true,
+      "result_sent_at": "2026-12-04T22:55:26.600061+09:00",
       "t15_sent": true
     },
     "45e98692b601b0e6": {
@@ -24,7 +27,10 @@
     "8bc72b52eff6c39a": {
       "date": "2026-12-04",
       "fred_baseline_obs_date": "2026-10-01",
+      "interpretation_sent": false,
       "pre_announced": true,
+      "result_sent": true,
+      "result_sent_at": "2026-12-04T22:55:26.600061+09:00",
       "t15_sent": true
     }
   },
