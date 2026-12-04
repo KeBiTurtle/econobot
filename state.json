@@ -24,15 +24,6 @@
       "date": "2026-12-04",
       "fred_baseline_obs_date": "2026-10-01",
       "pre_announced": true
-    },
-    "a194143a5aa67456": {
-      "date": "2026-11-19",
-      "fred_baseline_obs_date": "2026-11-07",
-      "interpretation_sent": true,
-      "pre_announced": true,
-      "result_sent": true,
-      "result_sent_at": "2026-11-19T22:35:24.651956+09:00",
-      "t15_sent": true
     }
   },
   "last_daily_digest_date": "2026-12-04"
