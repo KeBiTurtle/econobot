@@ -3,12 +3,14 @@
     "0443bf067dd4a9dc": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "pre_announced": true
+      "pre_announced": true,
+      "t15_sent": true
     },
     "0bbc26fb455d292d": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "pre_announced": true
+      "pre_announced": true,
+      "t15_sent": true
     },
     "3386b5bc92dcb015": {
       "date": "2026-12-04",
@@ -27,7 +29,8 @@
     "648fbe7dff065268": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "pre_announced": true
+      "pre_announced": true,
+      "t15_sent": true
     },
     "7f475812b3927b08": {
       "date": "2026-12-10",
@@ -46,7 +49,8 @@
     "b0e30c051a39adbe": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "pre_announced": true
+      "pre_announced": true,
+      "t15_sent": true
     }
   },
   "last_daily_digest_date": "2026-12-10"
