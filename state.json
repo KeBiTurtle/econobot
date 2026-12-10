@@ -3,7 +3,7 @@
     "0443bf067dd4a9dc": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": false,
+      "interpretation_sent": true,
       "pre_announced": true,
       "result_sent": true,
       "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
@@ -12,7 +12,7 @@
     "0bbc26fb455d292d": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": false,
+      "interpretation_sent": true,
       "pre_announced": true,
       "result_sent": true,
       "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
@@ -35,7 +35,7 @@
     "648fbe7dff065268": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": false,
+      "interpretation_sent": true,
       "pre_announced": true,
       "result_sent": true,
       "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
@@ -58,7 +58,7 @@
     "b0e30c051a39adbe": {
       "date": "2026-12-10",
       "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": false,
+      "interpretation_sent": true,
       "pre_announced": true,
       "result_sent": true,
       "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
