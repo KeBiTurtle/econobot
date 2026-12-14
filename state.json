@@ -46,6 +46,9 @@
       "pre_announced": true,
       "t15_sent": true
     },
+    "85eb437aa5199a3f": {
+      "fred_baseline_obs_date": "2026-10-01"
+    },
     "8bc72b52eff6c39a": {
       "date": "2026-12-04",
       "fred_baseline_obs_date": "2026-10-01",
@@ -63,6 +66,9 @@
       "result_sent": true,
       "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
       "t15_sent": true
+    },
+    "b8fcd5acfb1d0244": {
+      "fred_baseline_obs_date": "2026-10-01"
     }
   },
   "last_daily_digest_date": "2026-12-14"
