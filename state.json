@@ -62,7 +62,8 @@
       "t15_sent": true
     },
     "93633d1d54a94f1a": {
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "pre_announced": true
     },
     "b0e30c051a39adbe": {
       "date": "2026-12-10",
@@ -80,8 +81,9 @@
       "t15_sent": true
     },
     "c1fa08baedfcf423": {
-      "date": "2026-12-16"
+      "date": "2026-12-16",
+      "pre_announced": true
     }
   },
-  "last_daily_digest_date": "2026-12-15"
+  "last_daily_digest_date": "2026-12-16"
 }
