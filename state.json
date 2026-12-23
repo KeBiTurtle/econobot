@@ -71,12 +71,14 @@
     "cab7202c28d34f4c": {
       "date": "2026-12-23",
       "fred_baseline_obs_date": "2026-07-01",
-      "pre_announced": true
+      "pre_announced": true,
+      "t15_sent": true
     },
     "d45ea50290357b1a": {
       "date": "2026-12-23",
       "fred_baseline_obs_date": "2026-10-01",
-      "pre_announced": true
+      "pre_announced": true,
+      "t15_sent": true
     }
   },
   "last_daily_digest_date": "2026-12-23"
