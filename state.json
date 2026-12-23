@@ -77,7 +77,7 @@
     "d45ea50290357b1a": {
       "date": "2026-12-23",
       "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": false,
+      "interpretation_sent": true,
       "pre_announced": true,
       "result_sent": true,
       "result_sent_at": "2026-12-23T22:45:34.350415+09:00",
