@@ -1,42 +1,5 @@
 {
   "events": {
-    "0443bf067dd4a9dc": {
-      "date": "2026-12-10",
-      "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": true,
-      "pre_announced": true,
-      "result_sent": true,
-      "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
-      "t15_sent": true
-    },
-    "0bbc26fb455d292d": {
-      "date": "2026-12-10",
-      "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": true,
-      "pre_announced": true,
-      "result_sent": true,
-      "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
-      "t15_sent": true
-    },
-    "557dcd43292b3ce0": {
-      "date": "2026-12-10",
-      "pre_announced": true,
-      "t15_sent": true
-    },
-    "648fbe7dff065268": {
-      "date": "2026-12-10",
-      "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": true,
-      "pre_announced": true,
-      "result_sent": true,
-      "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
-      "t15_sent": true
-    },
-    "7f475812b3927b08": {
-      "date": "2026-12-10",
-      "pre_announced": true,
-      "t15_sent": true
-    },
     "85eb437aa5199a3f": {
       "date": "2026-12-15",
       "fred_baseline_obs_date": "2026-10-01",
@@ -46,15 +9,6 @@
     "93633d1d54a94f1a": {
       "date": "2026-12-16",
       "pre_announced": true,
-      "t15_sent": true
-    },
-    "b0e30c051a39adbe": {
-      "date": "2026-12-10",
-      "fred_baseline_obs_date": "2026-10-01",
-      "interpretation_sent": true,
-      "pre_announced": true,
-      "result_sent": true,
-      "result_sent_at": "2026-12-10T23:05:34.157000+09:00",
       "t15_sent": true
     },
     "b8fcd5acfb1d0244": {
