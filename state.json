@@ -1,15 +1,5 @@
 {
   "events": {
-    "93633d1d54a94f1a": {
-      "date": "2026-12-16",
-      "pre_announced": true,
-      "t15_sent": true
-    },
-    "c1fa08baedfcf423": {
-      "date": "2026-12-16",
-      "pre_announced": true,
-      "t15_sent": true
-    },
     "cab7202c28d34f4c": {
       "date": "2026-12-23",
       "fred_baseline_obs_date": "2026-07-01",
